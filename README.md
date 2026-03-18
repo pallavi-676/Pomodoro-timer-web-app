@@ -85,7 +85,7 @@ A modern, minimal, and fully responsive **Pomodoro Timer Web App** designed to b
 
 ---
  ## 🌐 Live Demo
- https://pomodoro-timer-web-app-ps.netlify.app/
+[👉 Click here to use the Pomodoro Timer](https://pomodoro-timer-web-app-ps.netlify.app/)
 ---
 
 ## 📦 Installation & Usage
